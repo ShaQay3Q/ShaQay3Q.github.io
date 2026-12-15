@@ -44,7 +44,7 @@ body {
 	gap: 60px;
 	list-style-type: none;
 }
-.header-nav ul li::before {
+.header-nav ul li:nth-child(n + 2)::before {
 	content: "|";
 
 	margin-right: 10px;
