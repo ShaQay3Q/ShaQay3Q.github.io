@@ -18,7 +18,7 @@ body {
 	height: 100vh;
 	display: grid;
 	grid-template-columns: 1fr 2fr;
-	grid-template-rows: auto;
+	grid-template-rows: auto 1fr auto;
 	grid-template-areas:
 		"aside header"
 		"aside content"
@@ -37,6 +37,8 @@ body {
 }
 
 .header-nav ul {
+	/* height: 80px; */
+	height: auto;
 	padding-right: 60px;
 	display: flex;
 	flex-wrap: wrap;
@@ -44,21 +46,23 @@ body {
 	gap: 60px;
 	list-style-type: none;
 }
-.header-nav ul li:nth-child(n + 2)::before {
+/* .header-nav ul li:nth-child(n + 2)::before */
+/* .header-nav ul li:not(:first-child)::before */
+.header-nav ul li + li::before {
 	content: "|";
-
-	margin-right: 10px;
+	margin-right: 20px;
 }
 
 /* --------------------------------------------- */
 /* MAIN */
 /*---------------------------------------------- */
-
+/* 
 .content {
 	grid-area: content;
-}
+} */
 
 main {
+	grid-area: content;
 	overflow-y: auto;
 }
 
@@ -99,7 +103,7 @@ main {
 	width: 100%;
 	height: auto;
 	/* object-fit: contain; */
-	object-fit: cover;
+	object-fit: contain;
 	object-position: left top;
 	display: block;
 }
