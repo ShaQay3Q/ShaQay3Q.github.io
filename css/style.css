@@ -13,14 +13,19 @@
 /* --------------------------------------------- */
 
 body {
+	font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+	line-height: 1.65;
+	/* background-color: #faf8f4; */
+	background-color: #faf4fa;
+	color: #252320;
 	outline: 3px solid black;
 	outline-offset: -3px;
 	padding: 10px 20px 0px 20px;
 	margin: 0;
 	height: 100vh;
 	display: grid;
-	grid-template-columns: 1fr 2fr;
-	grid-template-rows: auto 1fr auto;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+	grid-template-rows: auto minmax(0, 1fr) auto;
 	grid-template-areas:
 		"aside header"
 		"aside content"
@@ -29,6 +34,24 @@ body {
 	overflow: hidden;
 }
 
+a {
+	color: #252320;
+
+	/* color: #6a3559;
+	text-decoration: none; */
+	/* color: #3e6819; */
+	/* color: #e73c94; */
+	/* color: #cb1a76; */
+	size: 1rem;
+	text-decoration: underline;
+	text-decoration-color: transparent;
+	text-decoration-thickness: 3px;
+	text-underline-offset: 0.3em;
+}
+a:hover {
+	/* color: #48243d; */
+	color: #cb1a76;
+}
 /* --------------------------------------------- */
 /* HEADER */
 /* --------------------------------------------- */
@@ -37,6 +60,11 @@ body {
 	outline: 2px solid red;
 	margin: 10px;
 	grid-area: header;
+}
+
+.header-nav {
+	font-family: "Inter", system-ui, sans-serif;
+	font-weight: bolder;
 }
 
 .header-nav ul {
@@ -54,6 +82,21 @@ body {
 .header-nav ul li + li::before {
 	content: "|";
 	margin-right: 20px;
+	color: #252320;
+
+	/* color: #cb1a76; */
+}
+
+.header-nav a,
+main h2,
+main h3 {
+	font-weight: 600;
+}
+
+.header-nav a:hover,
+.header-nav a:focus-visible,
+.header-nav a[aria-current="location"] {
+	text-decoration-color: #cb1a76;
 }
 
 /* --------------------------------------------- */
@@ -69,6 +112,19 @@ main {
 	grid-area: content;
 	overflow-y: auto;
 	margin: 10px;
+}
+
+main h1 {
+	font-size: clamp(2.25rem, 3.5vw, 3.5rem);
+}
+
+main p {
+	max-inline-size: 60ch;
+	font-size: 1.125rem;
+}
+
+main p + p {
+	margin-block-start: 1em;
 }
 
 /* --------------------------------------------- */
@@ -94,15 +150,16 @@ main {
 	width: 100%;
 	margin-top: 20px;
 	display: flex;
-	flex-wrap: wrap;
-	align-items: baseline;
-	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+	/* justify-content: center; */
+	text-align: center;
 	gap: 10px;
 
 	outline: 3px solid orange;
 }
 
-.profile header p::before {
+/* .profile header p::before {
 	content: "";
 	display: inline-block;
 	width: 5px;
@@ -110,7 +167,7 @@ main {
 	border-radius: 50%;
 	margin-right: 8px;
 	background: currentColor;
-}
+} */
 
 .profile img {
 	/* flex-grow: 1;
@@ -125,6 +182,16 @@ main {
 	outline: 3px solid purple;
 }
 
+.profile h2,
+main h1 {
+	font-family: inherit;
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.profile h2 {
+	font-size: clamp(1.5rem, 2.2vw, 2.25rem);
+}
 /* --------------------------------------------- */
 /* FOOTER */
 /*---------------------------------------------- */
