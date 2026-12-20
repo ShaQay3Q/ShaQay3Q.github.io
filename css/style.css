@@ -207,3 +207,76 @@ footer {
 	height: 24px;
 	width: 24px;
 }
+
+/* --------------------------------------------- */
+/* HOMEPAGE */
+/*---------------------------------------------- */
+/* #home {
+	display: block;
+} */
+
+#about:target {
+	display: block;
+}
+
+/* --------------------------------------------- */
+/* ABOUT */
+/*---------------------------------------------- */
+
+#about {
+	display: none;
+}
+
+#about:target {
+	display: block;
+}
+
+main:has(#about:target) #home {
+	display: none;
+}
+
+/* --------------------------------------------- */
+/* PROJECTS */
+/*---------------------------------------------- */
+#projects {
+	display: none;
+}
+
+#projects:target {
+	display: block;
+}
+
+main:has(#projects:target) #home {
+	display: none;
+}
+
+/* --------------------------------------------- */
+/* BLOG */
+/*---------------------------------------------- */
+#blog {
+	display: none;
+}
+
+#blog:target {
+	display: block;
+}
+
+main:has(#blog:target) #home {
+	display: none;
+}
+
+/* --------------------------------------------- */
+/* CONTACT */
+/*---------------------------------------------- */
+
+#contact {
+	display: none;
+}
+
+#contact:target {
+	display: block;
+}
+
+main:has(#contact:target) #home {
+	display: none;
+}
