@@ -4,97 +4,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Shaghayegh Sahandi – Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 
+<!-- add class="debug" to <body> to see your borders -->
+
 <body>
 
+    <!-- --------------------------------------------- -->
+    <!-- HEADER -->
+    <!-- ---------------------------------------------- -->
     <header class="site-header">
-        <nav aria-label="Primary" class="header-nav">
-            <ul>
-                <li>
-                    <a href="#home">Homepage</a>
-                </li>
-                <li>
-                    <a href="#about">About</a>
-                </li>
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-                <li>
-                    <a href="#blog">Blog</a>
-                </li>
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
+        <a class="brand" href="#home">
+            <img src="./assets/img/shaport.png" alt="">
+            Shaghayegh Sahandi
+        </a>
+        <nav aria-label="Primary">
+            <a href="#home">Homepage</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
-    <aside class="profile">
-        <header>
-            <h2>Shaghayegh Sahandi</h2>
-            <h3>
-                Developer
-            </h3>
-        </header>
 
-        <img src="./assets/img/shaport.png" alt="Portrait of Shaghayegh">
-
-    </aside>
+    <!-- --------------------------------------------- -->
+    <!-- MAIN -->
+    <!-- ---------------------------------------------- -->
     <main>
-        <!-- current page -->
-        <!-- HOME -->
-        <section id="home" class="home">
-            <h1>
-                Hello! I am Shaghayeh...
-            </h1>
-            <p>
-                <!-- infor aboute me -->
-                a web developer based in Leipzig. I enjoy building accessible websites that are simple, straightforward,
-                easy to navigate, and maintainable.
-            </p>
+        <!-- --------------------------------------------- -->
+        <!-- HOMEPAGE -->
+        <!-- ---------------------------------------------- -->
+        <section id="home">
+            <img class="portrait" src="./assets/img/shaport.png" alt="Portrait of Shaghayegh">
+            <div>
+                <h1>
+                    Hello! I am Shaghayeh...
+                </h1>
+                <p>
+                    <!-- infor aboute me -->
+                    a web developer based in Leipzig. I enjoy building accessible websites that are simple,
+                    straightforward,
+                    easy to navigate, and maintainable.
+                </p>
 
-            <p>Having made a lateral entry into the development world, my natural curiosity drives me to understand
-                what happens under the hood—and how things are really supposed to work. I am still learning, and I’m
-                currently working through CS50’s Introduction to Computer Science.
-            </p>
-            <a href="#about">
-                <!-- should open to about page -->
-                More about me →
-            </a>
+                <p>Having made a lateral entry into the development world, my natural curiosity drives me to understand
+                    what happens under the hood—and how things are really supposed to work. I am still learning, and I’m
+                    currently working through CS50’s Introduction to Computer Science.
+                </p>
+                <a href="#about">
+                    <!-- should open to about page -->
+                    More about me →
+                </a>
+            </div>
         </section>
 
+        <!-- --------------------------------------------- -->
         <!-- ABOUT -->
+        <!-- ---------------------------------------------- -->
         <section id="about">
-            <h1>About</h1>
-            <p>I’m Shaghayegh (<bdi lang="fa" dir="rtl">شقایق</bdi>), although most people call me Sha - my Iranian name
-                tends to trip people up, so I
-                keep
-                it simple.</p>
-            <p>My path into tech hasn’t been an easy straight line. I studied physics, then spent years organizing and
-                coordinating refugee rights campaigns before pivoting into hospitality to open Rebel Milo, an inclusive
-                vegan and gluten-free café built as a safe, welcoming space for marginalized groups. When life took a
-                difficult turn, I walked away from the café to leave a toxic relationship behind and reclaim my freedom.
-            </p>
-            <p>What started as a coding hobby quickly turned into a passion. I love building things out of pure code and
-                letting my curiosity pull me down new rabbit holes. At my core, I’m a learner and a problem-solver -
-                right now
-                channeling that energy into thoughtful, practical websites for people who need them.</p>
-            <p>What ties all of those chapters together is the same impulse: spotting needs, finding solutions, and
-                building something functional out of basic pieces for a real purpose - a campaign, an elaborate cake, a
-                concept, or a working system. That background trained me to break problems down to their fundamentals
-                and
-                pay attention to how people actually move through a space: what confuses them, what makes them stay, and
-                what genuinely meets a need.</p>
-            <p>currently based in Leipzig, I’m taking on freelance web development projects - and keeping on learning.
-            </p>
-
+            <div class="about-main">
+                <h1>About</h1>
+                <div class="about-text" tabindex="0">
+                    <p>I’m Shaghayegh (<bdi lang="fa" dir="rtl">شقایق</bdi>), although most people call me Sha - my
+                        Iranian name
+                        tends to trip people up, so I
+                        keep
+                        it simple.</p>
+                    <p>My path into tech hasn’t been an easy straight line. I studied physics, then spent years
+                        organizing and
+                        coordinating refugee rights campaigns before pivoting into hospitality to open Rebel Milo, an
+                        inclusive
+                        vegan and gluten-free café built as a safe, welcoming space for marginalized groups. When life
+                        took a
+                        difficult turn, I walked away from the café to leave a toxic relationship behind and reclaim my
+                        freedom.
+                    </p>
+                    <p>What started as a coding hobby quickly turned into a passion. I love building things out of pure
+                        code and
+                        letting my curiosity pull me down new rabbit holes. At my core, I’m a learner and a
+                        problem-solver -
+                        right now
+                        channeling that energy into thoughtful, practical websites for people who need them.</p>
+                    <p>What ties all of those chapters together is the same impulse: spotting needs, finding solutions,
+                        and
+                        building something functional out of basic pieces for a real purpose - a campaign, an elaborate
+                        cake, a
+                        concept, or a working system. That background trained me to break problems down to their
+                        fundamentals
+                        and
+                        pay attention to how people actually move through a space: what confuses them, what makes them
+                        stay, and
+                        what genuinely meets a need.</p>
+                    <p>currently based in Leipzig, I’m taking on freelance web development projects - and keeping on
+                        learning.
+                    </p>
+                </div>
+            </div>
             <section class="skills">
                 <h2>Skills</h2>
 
@@ -126,139 +137,116 @@
             </section>
         </section>
 
+        <!-- --------------------------------------------- -->
         <!-- PROJECTS -->
+        <!-- ---------------------------------------------- -->
         <section id="projects">
             <h1>Projects</h1>
-            <article>
-                <h2>Weather App</h2>
 
-                <p>
-                    A simple weather application built with Node.js
-                </p>
+            <fieldset class="tabs">
+                <legend class="sr-only">Project category</legend>
+                <label><input type="radio" name="category" id="tab-client" checked> Client work <small>1</small></label>
+                <label><input type="radio" name="category" id="tab-apps"> Apps and games <small>4</small></label>
+                <label><input type="radio" name="category" id="tab-puzzles"> Puzzles <small>2</small></label>
+            </fieldset>
 
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/weather-app">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>Advent of Code 2025</h2>
+            <div class="panel" id="panel-client">
+                <details open>
+                    <summary>Sichtbar und Selbstbestimmt</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Sichtbar und Selbstbestimmt"> -->
+                        <p>Website created by Hugo</p>
+                        <a href="https://github.com/ShaQay3Q/sichtbar-und-selbstbestimmt">View code</a>
+                    </div>
+                </details>
+            </div>
 
-                <p>
-                    Advent of Code 2025 puzzles solved in C
-                </p>
+            <div class="panel" id="panel-apps">
+                <details>
+                    <summary>Weather App</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Weather App"> -->
+                        <p>A simple weather application built with Node.js</p>
+                        <a href="https://github.com/ShaQay3Q/weather-app">View code</a>
+                    </div>
+                </details>
+                <details>
+                    <summary>Memory Game</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Memory Game"> -->
+                        <p>Memory game built with TypeScript focusing on DOM manipulation.</p>
+                        <a href="https://github.com/ShaQay3Q/memory-game">View code</a>
+                    </div>
+                </details>
+                <details>
+                    <summary>Tic-tac-toe</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Tic-tac-toe"> -->
+                        <p>Used React and JavaScript</p>
+                        <a href="https://github.com/ShaQay3Q/react-tic-tac-toe-01">View code</a>
+                    </div>
+                </details>
+                <details>
+                    <summary>Rock-Paper-Scissors</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Rock-Paper-Scissors"> -->
+                        <p>JavaScript implementation of the classic Rock–Paper–Scissors game.</p>
+                        <a href="https://github.com/ShaQay3Q/rock-paper-scissors">View code</a>
+                    </div>
+                </details>
+            </div>
 
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/AoC-2025">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>tic-tac-toe</h2>
-
-                <p>
-                    Used React and JavaScript
-                </p>
-
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/react-tic-tac-toe-01">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>Memory Game</h2>
-
-                <p>
-                    Memory game built with TypeScript focusing on DOM manipulation.
-                </p>
-
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/memory-game">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>Rock-Paper-Scissors</h2>
-
-                <p>
-                    JavaScript implementation of the classic Rock–Paper–Scissors game.
-                </p>
-
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/rock-paper-scissors">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>Advent of Code 2015</h2>
-
-                <p>
-                    Puzzles solve in Go
-                </p>
-
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/advent-of-code-2015">GitHub</a>
-                </footer>
-            </article>
-            <article>
-                <h2>Sichtbar und Selbstbestimmt</h2>
-
-                <p>
-                    Website created by Hugo
-                </p>
-
-                <footer>
-                    <a href="https://github.com/ShaQay3Q/sichtbar-und-selbstbestimmt">GitHub</a>
-                </footer>
-            </article>
-            <!-- <article>
-                    <h2>Advent of Code 2015</h2>
-
-                    <p>
-                        Puzzles solve in Go
-                    </p>
-
-                    <a href="https://github.com/ShaQay3Q/advent-of-code-2015">GitHub</a>
-                </article> -->
-
+            <div class="panel" id="panel-puzzles">
+                <details>
+                    <summary>Advent of Code 2025</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Advent of Code 2025"> -->
+                        <p>Advent of Code 2025 puzzles solved in C</p>
+                        <a href="https://github.com/ShaQay3Q/AoC-2025">View code</a>
+                    </div>
+                </details>
+                <details>
+                    <summary>Advent of Code 2015</summary>
+                    <div class="details">
+                        <!-- add later: <img src="./assets/img/NAME.png" alt="Screenshot of Advent of Code 2015"> -->
+                        <p>Puzzles solved in Go</p>
+                        <a href="https://github.com/ShaQay3Q/advent-of-code-2015">View code</a>
+                    </div>
+                </details>
+            </div>
         </section>
 
+        <!-- --------------------------------------------- -->
         <!-- BLOG -->
+        <!-- ---------------------------------------------- -->
         <section id="blog">
             <h1>Blog</h1>
-            <h2>Coming soon!</h2>
+            <p>Coming soon!</p>
         </section>
 
-
+        <!-- --------------------------------------------- -->
         <!-- CONTACT -->
+        <!-- ---------------------------------------------- -->
         <section id="contact">
-
-            <h1>Contact</h1>
-
+            <div>
+                <h1>Let’s talk.</h1>
+                <p>Do you need a website that is simple, accessible and easy to maintain? Write to me and tell me a bit
+                    about your project.</p>
+                <p>You can write in English or German.</p>
+            </div>
             <address>
-
-                <a href="mailto:shaghay3gh@gmail.com">
-                    <img class="icon" src="./assets/img/emailat.svg" alt="e-mail">
-                    <span>e-mail</span>
-                </a>
-
-                <a href="github.com/ShaQay3Q">
-                    <img class="icon" src="./assets/img/github.svg" alt="Github">
-                    <span>ShaQay3Q</span>
-                </a>
-
-                <a href="www.linkedin.com/in/shaghayegh-sahandi/">
-                    <img class="icon" src="./assets/img/linkdin.svg" alt="Linkdin">
-                    <span>shaghayegh-sahandi</span> </a>
-
-                <a href="">shaghay3gh_57080</a>
-
+                <div>
+                    <h2>Email</h2><a href="mailto:shaghayegh@gmail.com">shaghay3gh@gmail.com</a>
+                </div>
+                <div>
+                    <h2>GitHub</h2><a href="https://github.com/ShaQay3Q">ShaQay3Q</a>
+                </div>
+                <div>
+                    <h2>LinkedIn</h2><a href="https://www.linkedin.com/in/shaghayegh-sahandi/">Shaghayegh Sahandi</a>
+                </div>
             </address>
-
         </section>
-
-
     </main>
-    <footer>
-
-        <!-- contact info, linkdin, github link-->
-
-    </footer>
 
 </body>
 
