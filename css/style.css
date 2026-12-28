@@ -5,9 +5,11 @@
 :root {
 	--bg: #f9f4fa;
 	--text: #1f1d1b;
+	--line: #c0c5e8;
 	--muted: #5e5955;
-	--line: #d9d6d2;
-	--accent: #b3261a; /* poppy. plum: #8e2a63, leaf: #3f6218 */
+	/* --line: #d9d6d2; */
+	--accent: #e73c8c;
+	/* --accent: #b3261a; poppy. plum: #8e2a63, leaf: #3f6218 */
 }
 
 *,
@@ -171,7 +173,20 @@ main:has(> :target:not(#home)) > #home {
 
 #home p {
 	max-width: 60ch;
-	margin-bottom: 1em;
+	margin-bottom: 0.1em;
+}
+
+#home .lead {
+	margin-bottom: 1.5rem;
+	font-size: 1.5rem;
+	line-height: 1.5;
+}
+
+.home-links {
+	margin-top: 2rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4rem;
 }
 
 /* --------------------------------------------- */
