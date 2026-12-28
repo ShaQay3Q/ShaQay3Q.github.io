@@ -5,9 +5,12 @@
 :root {
 	--bg: #f9f4fa;
 	--text: #1f1d1b;
-	--line: #c0c5e8;
-	--muted: #5e5955;
-	/* --line: #d9d6d2; */
+	/* --line: #d2c0e8; */
+	--line: #c3a7b4;
+	--outline: #949494;
+	/* --line: #ebbcce; */
+	/* --muted: #5e5955; */
+	--muted: #60555a;
 	--accent: #e73c8c;
 	/* --accent: #b3261a; poppy. plum: #8e2a63, leaf: #3f6218 */
 }
@@ -83,16 +86,23 @@ a:hover {
 	gap: 1rem;
 	font-weight: 700;
 	text-decoration: none;
+	justify-content: center;
 }
 
 .brand img {
 	display: none; /* hidden on the homepage */
 	width: 64px;
 	height: 64px;
-	border: 1px solid var(--line);
+	border: 1px solid var(--outline);
 	border-radius: 50%;
 	object-fit: cover;
 	object-position: top;
+}
+
+.brand-name {
+	justify-items: right;
+	/* font-size: clamp(1.5, 2vw, 1.5rem); */
+	font-size: 1.125rem;
 }
 
 nav {
